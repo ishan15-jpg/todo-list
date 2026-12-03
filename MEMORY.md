@@ -1,0 +1,1 @@
+- [Setup Matt Pocock's skills](CLAUDE.md) — sets up issue tracker, triage labels, domain docs for the engineering skills
